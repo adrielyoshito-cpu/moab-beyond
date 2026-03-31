@@ -1,0 +1,31 @@
+{
+  "survey": "legacy_2021",
+  "respondents": 46,
+  "conducted": "October 2021",
+  "format_preferences": [
+    { "format": "Social get-togethers (dinners, BBQs)", "avg_score": 4.22, "rank": 1 },
+    { "format": "Local adventure activities (climbing, slacklining)", "avg_score": 4.15, "rank": 2 },
+    { "format": "Medium trips (10–30 people)", "avg_score": 4.04, "rank": 3 },
+    { "format": "Small trips (under 10 people)", "avg_score": 3.87, "rank": 4 },
+    { "format": "Trip itineraries / sharing tips", "avg_score": 3.76, "rank": 5 },
+    { "format": "Scuba trips", "avg_score": 3.72, "rank": 6 },
+    { "format": "Outdoor service opportunities", "avg_score": 3.70, "rank": 7 },
+    { "format": "Big trips (50+ people)", "avg_score": 3.52, "rank": 8 },
+    { "format": "Married/couple trips", "avg_score": 3.09, "rank": 9 }
+  ],
+  "top_barriers": [
+    { "barrier": "Work schedule / time off", "mentions": 15 },
+    { "barrier": "Not hearing about trips / not getting invited", "mentions": 8 },
+    { "barrier": "Big group sizes feel overwhelming", "mentions": 5 },
+    { "barrier": "Cost / money", "mentions": 4 },
+    { "barrier": "Not knowing people / social anxiety", "mentions": 4 },
+    { "barrier": "Married / couples uncertainty", "mentions": 3 }
+  ],
+  "experience_distribution": [
+    { "trips_taken": "4+", "count": 21, "pct": 45.7 },
+    { "trips_taken": "2", "count": 10, "pct": 21.7 },
+    { "trips_taken": "1", "count": 5, "pct": 10.9 },
+    { "trips_taken": "3", "count": 5, "pct": 10.9 },
+    { "trips_taken": "0", "count": 5, "pct": 10.9 }
+  ]
+}

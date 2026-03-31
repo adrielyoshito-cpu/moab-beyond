@@ -1,0 +1,50 @@
+{
+  "total_survey_respondents": 109,
+  "surveys_conducted": 3,
+  "years_active": 6,
+  "events_organized": 100,
+  "top_activities_mentioned": [
+    { "activity": "Canyoneering", "mentions": 28 },
+    { "activity": "Hiking", "mentions": 26 },
+    { "activity": "Scuba Diving", "mentions": 18 },
+    { "activity": "Mountain Biking", "mentions": 15 },
+    { "activity": "Rock Climbing", "mentions": 14 },
+    { "activity": "Backpacking", "mentions": 12 },
+    { "activity": "Skiing/Snowboarding", "mentions": 10 },
+    { "activity": "Kayaking/Paddling", "mentions": 9 },
+    { "activity": "International Travel", "mentions": 8 },
+    { "activity": "Photography", "mentions": 6 }
+  ],
+  "skills_offered": [
+    { "skill": "Photography / Film", "count": 4, "category": "teaching" },
+    { "skill": "Sailing Instruction", "count": 1, "category": "technical", "note": "Professional sailing instructor" },
+    { "skill": "Fly Fishing", "count": 3, "category": "teaching" },
+    { "skill": "Canyoneering Lead", "count": 4, "category": "technical" },
+    { "skill": "Scuba / Freediving", "count": 3, "category": "technical" },
+    { "skill": "Survival Skills", "count": 1, "category": "teaching" },
+    { "skill": "Trip Planning / Logistics", "count": 5, "category": "planning" },
+    { "skill": "Event Planning", "count": 2, "category": "planning", "note": "One is professional event planner" },
+    { "skill": "Tour Design", "count": 1, "category": "planning", "note": "Professional tour designer" },
+    { "skill": "Wild Edible Plants", "count": 1, "category": "teaching" },
+    { "skill": "Rock Climbing Lead", "count": 2, "category": "technical" },
+    { "skill": "Team Building Facilitation", "count": 1, "category": "teaching" },
+    { "skill": "4WD / Off-road Vehicle", "count": 1, "category": "gear" },
+    { "skill": "Cabin / Space Hosting", "count": 2, "category": "gear" }
+  ],
+  "notable_members": [
+    { "descriptor": "Professional sailing instructor", "skill": "Sailing" },
+    { "descriptor": "Professional event planner", "skill": "Event planning" },
+    { "descriptor": "Professional tour designer", "skill": "Trip logistics" },
+    { "descriptor": "ER nurse, international traveler 3x/year", "skill": "Medical, off-roading" },
+    { "descriptor": "Pilot + scuba diver + software engineer", "skill": "Multi-skilled" },
+    { "descriptor": "28 countries, Spanish speaker, scuba certified", "skill": "International trips" }
+  ],
+  "category_demand": [
+    { "category": "Southwest/Mexico", "avg_score_per_person": 1.06, "rank": 1 },
+    { "category": "Ocean/Scuba/Water", "avg_score_per_person": 0.94, "rank": 2 },
+    { "category": "International (Big)", "avg_score_per_person": 0.84, "rank": 3 },
+    { "category": "Utah/Local", "avg_score_per_person": 0.86, "rank": 4 },
+    { "category": "Biking", "avg_score_per_person": 0.73, "rank": 5 },
+    { "category": "Backpacking/Peaks", "avg_score_per_person": 0.67, "rank": 6 }
+  ]
+}
